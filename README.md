@@ -23,5 +23,12 @@ DL-Gen_AI_project-t3-2026/
 │   ├── SurfaceGuard_EDA.ipynb
 │   ├── SurfaceGuard_Finla.ipynb
 │   └── surfaceguard_myunet_baseline.ipynb
+├── Reports/
+│   ├── SurfaceGuard_report.pdf
+│   └── report.md
+├── milestone-1.ipynb
+├── milestone-3.ipynb
+├── milestone-4.ipynb
+├── milestone-5.ipynb
 └── README.md
 ```
