@@ -1,0 +1,6 @@
+streamlit>=1.50
+torch>=2.2,<2.11
+torchvision>=0.17,<0.26
+segmentation-models-pytorch>=0.3.3,<0.7
+Pillow>=10.0
+numpy>=1.24
